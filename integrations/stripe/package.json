@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-stripe-integration",
+  "version": "1.0.0",
+  "description": "Stripe payment processing integration for WhatsApp Business API",
+  "main": "stripe-integration.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "stripe",
+    "payments",
+    "integration"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "stripe": "^14.5.0",
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  }
+}

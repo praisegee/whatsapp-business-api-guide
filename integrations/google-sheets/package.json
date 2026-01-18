@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-google-sheets-integration",
+  "version": "1.0.0",
+  "description": "Google Sheets integration for WhatsApp Business API",
+  "main": "sheets-integration.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "setup": "node -e \"require('./sheets-integration').setupSpreadsheet()\""
+  },
+  "keywords": [
+    "whatsapp",
+    "google-sheets",
+    "integration",
+    "logging"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^126.0.0",
+    "dotenv": "^16.3.1"
+  }
+}
